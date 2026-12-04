@@ -27,6 +27,9 @@ jobs:
           - "tools"
     env:
       GOFLAGS: -mod=readonly
+      # Check each module on its own Go version; go.work asks for a newer Go
+      # than tests/common and tools declare.
+      GOWORK: "off"
     defaults:
       run:
         working-directory: ${{ matrix.dir }}
