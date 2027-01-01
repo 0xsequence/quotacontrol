@@ -1,14 +1,11 @@
 module tools
 
-go 1.23.12
-
-toolchain go1.24.3
+go 1.25.0
 
 require (
 	github.com/goware/rerun v0.1.0
 	github.com/mfridman/tparse v0.18.0
 	github.com/webrpc/webrpc v0.31.1
-	
 )
 
 require (
@@ -25,6 +22,6 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/sys v0.35.0 // indirect
-	golang.org/x/term v0.32.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/term v0.43.0 // indirect
 )
